@@ -1,22 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Badr-eddine — Portfolio</title>
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <title>Badr-eddine Nouna — Marketing Digital &amp; Création de Contenu</title>
+  <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
   <header>
     <nav class="nav">
-      <a class="brand" href="#home">Badr-eddine</a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <a class="brand" href="#home">Badr-eddine<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
+        <li><a href="#home">Accueil</a></li>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#stats">Impact</a></li>
         <li><a href="#services">Services</a></li>
-        <li><a href="#projects">Projects</a></li>
+        <li><a href="#projects">Séries &amp; Projets</a></li>
+        <li><a href="#gallery">Visuels</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -24,83 +25,192 @@
 
   <main>
     <section id="home" class="hero">
-      <div>
-        <h1>Hi, I'm Badr-eddine</h1>
-        <h2>UI/UX Designer &amp; Developer</h2>
-        <p>Personal portfolio website.</p>
-        <a class="btn" href="#contact">Contact Me</a>
+      <div class="hero-copy">
+        <span class="badge">ENCG · Marketing Digital &amp; IA</span>
+        <h1>Badr-eddine Nouna</h1>
+        <h2>Créateur de Contenu &amp; Stratégie Digitale</h2>
+        <p>
+          Obsession du moment : créer &amp; inspirer. Je transforme les concepts business,
+          le marketing digital et l'IA en contenus clairs, mémorables et orientés résultats.
+        </p>
+        <div class="actions">
+          <a class="btn" href="#contact">Me contacter</a>
+          <a class="btn btn-outline" href="mailto:Badr-eddine.nouna.27@ump.ac.ma?subject=Collaboration%20%2F%20Contact%20Portfolio&amp;body=Bonjour%20Badr-eddine%2C%0A%0AJe%20vous%20contacte%20suite%20%C3%A0%20la%20visite%20de%20votre%20portfolio.">Email</a>
+          <a class="btn btn-outline" href="https://www.instagram.com/nouna._.badr.eddine._.0fficiel?cnvx=MTloM2Z3a3ptZDJnbg==" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn btn-outline" href="https://wa.me/212631394514?text=Bonjour%20Badr-eddine%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio." target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn-outline" href="tel:+212631394514">Appeler</a>
+        </div>
       </div>
-      <div class="avatar-box">
+
+      <div class="avatar-box avatar-box--circle">
         <img
-          src="assets/img/profil.jpeg"
-          alt="Profile picture"
-          data-fallback-exts="jpg,png,webp"
+          src="https://lh3.googleusercontent.com/d/1gBminxI34ZBvF3TxWYy_dCGoEAH7u2TN"
+          alt="Portrait circulaire de Badr-eddine Nouna — badr-gallery3"
         />
+        <div class="avatar-caption">
+          <strong>Badr-eddine Nouna</strong>
+          <span>Marketing · AI · Branding</span>
+        </div>
       </div>
     </section>
 
     <section id="about">
-      <h3>About</h3>
+      <h3>À propos &amp; Positionnement</h3>
       <div class="card about-grid">
         <img
-          src="assets/img/about.jpeg"
-          alt="About image"
-          data-fallback-exts="jpg,png,webp"
+          src="https://lh3.googleusercontent.com/d/1zq88pa76g-oE32rdIHEbi2e2viIUlp-U"
+          alt="Visuel À propos — badr-gallery1"
         />
-        <p>Add your bio and background here.</p>
+        <div class="about-text">
+          <p>
+            Étudiant à l'ENCG spécialisé en Marketing &amp; Business. Mon approche croise
+            <strong>la psychologie de la vente</strong>, <strong>le storytelling visuel</strong>
+            et <strong>l'automatisation par l'IA</strong> pour aider les marques et étudiants
+            à passer d'une présence passive à une autorité visible.
+          </p>
+          <div class="pill-row">
+            <span class="pill">Growth &amp; Acquisition</span>
+            <span class="pill">Carrousels à fort taux de rétention</span>
+            <span class="pill">Prompting &amp; Workflows IA</span>
+            <span class="pill">Maroc · Disponible collaborations</span>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="skills">
-      <h3>Skills</h3>
-      <div class="chips">
-        <span class="chip">HTML</span>
-        <span class="chip">CSS</span>
-        <span class="chip">JavaScript</span>
-        <span class="chip">UI/UX</span>
+    <section id="stats">
+      <h3>Ce qui fait la différence</h3>
+      <div class="stats-grid">
+        <div class="card stat-card">
+          <strong>24h</strong>
+          <span>Réponse &amp; exécution rapide</span>
+        </div>
+        <div class="card stat-card">
+          <strong>30+</strong>
+          <span>Frameworks IA &amp; hooks prêts</span>
+        </div>
+        <div class="card stat-card">
+          <strong>360°</strong>
+          <span>Stratégie, contenu &amp; conversion</span>
+        </div>
       </div>
     </section>
 
     <section id="services">
-      <h3>Services</h3>
-      <div class="grid">
+      <h3>Services Marketing Digital</h3>
+      <div class="grid-3">
         <div class="card">
-          <h4>UI/UX Design</h4>
-          <p>Clean interfaces and prototypes.</p>
+          <span class="tag">01 · Stratégie</span>
+          <h4>Positionnement &amp; Funnel</h4>
+          <p>Définition de l'offre, angles d'attaque, calendrier éditorial et conversion DM/WhatsApp.</p>
         </div>
         <div class="card">
-          <h4>Web Development</h4>
-          <p>Responsive websites and apps.</p>
+          <span class="tag">02 · Contenu</span>
+          <h4>Direction Artistique &amp; Carrousels</h4>
+          <p>Hooks percutants, hiérarchie typographique et séries éducatives prêtes à publier.</p>
+        </div>
+        <div class="card">
+          <span class="tag">03 · IA Appliquée</span>
+          <h4>Productivité &amp; Veille</h4>
+          <p>Intégration de l'IA dans la recherche, la structuration d'idées et le contrôle qualité.</p>
         </div>
       </div>
     </section>
 
     <section id="projects">
-      <h3>Projects</h3>
-      <div class="grid">
-        <div class="card">
-          <h4>Project 1</h4>
-          <p>Portfolio / Web project.</p>
-        </div>
-        <div class="card">
-          <h4>Project 2</h4>
-          <p>Interactive interface.</p>
-        </div>
+      <h3>Séries &amp; Projets Clés</h3>
+      <div class="grid-2">
+        <article class="card project-card">
+          <img
+            src="https://lh3.googleusercontent.com/d/12Jg7mSsZAXK7Ceuu0DxnGxNS0Lum5YgP"
+            alt="Projet 1 — badr-gallery2"
+          />
+          <div>
+            <span class="tag">Série IA &amp; Futur</span>
+            <h4>IA Carrière 2027 — Antigravity Skills</h4>
+            <p>
+              Cartographie des compétences humaines et techniques face à l'automatisation :
+              prompting, vérification, soft skills et leadership.
+            </p>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <img
+            src="https://lh3.googleusercontent.com/d/1mc7C3qF4EXqeHF9k1qThhUOlskRBZzbR"
+            alt="Projet 2 — badr-hero"
+          />
+          <div>
+            <span class="tag">Business &amp; Terrain</span>
+            <h4>3 Choses que l'ENCG ne t'apprend pas</h4>
+            <p>
+              Retour d'expérience pragmatique sur la négociation, l'exécution rapide et la
+              construction d'une audience organique.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h3>Galerie Visuelle</h3>
+      <div class="gallery-grid">
+        <figure class="card gallery-item">
+          <img src="https://lh3.googleusercontent.com/d/1KCPdkLqYclr5gALSRvCC43k7aVIpNfSr" alt="Visuel 1 — badr-about" />
+          <figcaption>Identité sombre &amp; accents électriques</figcaption>
+        </figure>
+        <figure class="card gallery-item">
+          <img src="https://lh3.googleusercontent.com/d/1gzwDL6Ee9oi3g5h3SQGSUBZ0HoMxSJ18" alt="Visuel 2 — badr-project1" />
+          <figcaption>Soft skills &amp; communication</figcaption>
+        </figure>
+        <figure class="card gallery-item">
+          <img src="https://lh3.googleusercontent.com/d/11Ts9K1aQPE6tvTv8ieMAz2AY8ZbyHZc1" alt="Visuel 3 — badr-project2" />
+          <figcaption>Skills IA &amp; automatisation</figcaption>
+        </figure>
       </div>
     </section>
 
     <section id="contact">
-      <h3>Contact</h3>
+      <h3>Contact Direct</h3>
+      <div class="card contact-links">
+        <a class="contact-item" href="mailto:Badr-eddine.nouna.27@ump.ac.ma?subject=Collaboration%20%2F%20Contact%20Portfolio&amp;body=Bonjour%20Badr-eddine%2C%0A%0AJe%20vous%20contacte%20suite%20%C3%A0%20la%20visite%20de%20votre%20portfolio.">
+          <strong>Email académique &amp; pro</strong>
+          <span>Badr-eddine.nouna.27@ump.ac.ma</span>
+        </a>
+        <a class="contact-item" href="https://www.instagram.com/nouna._.badr.eddine._.0fficiel?cnvx=MTloM2Z3a3ptZDJnbg==" target="_blank" rel="noopener">
+          <strong>Instagram officiel</strong>
+          <span>@nouna._.badr.eddine._.0fficiel</span>
+        </a>
+        <a class="contact-item" href="https://wa.me/212631394514?text=Bonjour%20Badr-eddine%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio." target="_blank" rel="noopener">
+          <strong>WhatsApp direct</strong>
+          <span>+212 6 31 39 45 14</span>
+        </a>
+        <a class="contact-item" href="tel:+212631394514">
+          <strong>Appel téléphonique</strong>
+          <span>+212 6 31 39 45 14</span>
+        </a>
+      </div>
+
       <form class="card form-row" id="contactForm">
-        <input type="text" name="name" placeholder="Your name" required />
-        <input type="email" name="email" placeholder="Your email" required />
-        <textarea name="message" rows="4" placeholder="Your message" required></textarea>
-        <button class="btn" type="submit">Send Message</button>
+        <div class="form-2col">
+          <input type="text" name="name" placeholder="Votre nom / marque" required />
+          <input type="email" name="email" placeholder="Votre email" required />
+        </div>
+        <input type="text" name="subject" placeholder="Sujet (Collaboration, Campagne, Consulting...)" />
+        <textarea name="message" rows="4" placeholder="Votre message..." required></textarea>
+        <div class="actions">
+          <button class="btn" type="submit">Envoyer sur WhatsApp</button>
+          <button class="btn btn-outline" type="button" id="sendEmailBtn">Envoyer par Email</button>
+        </div>
         <div id="formStatus" role="status"></div>
       </form>
     </section>
   </main>
 
-  <script src="assets/js/main.js"></script>
+  <footer class="footer">
+    <p>© 2026 Badr-eddine Nouna · Marketing Digital &amp; Création de Contenu</p>
+  </footer>
+
+  <script src="./script.js"></script>
 </body>
 </html>
