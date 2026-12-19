@@ -1,74 +1,178 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بدر الدين نونة — محفظتي الرقمية</title>
+  <style>
+    :root {
+      --bg: #0a1128;
+      --card: #121d3f;
+      --text: #eaf4fc;
+      --muted: #a6bdd6;
+      --accent: #3b82f6;
+      --border: #243763;
+    }
 
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+    * { box-sizing: border-box; }
 
-      <!--=============== REMIXICONS ===============-->
-      <link href="https://cdn.jsdelivr.net/npm/remixicon@3.0.0/fonts/remixicon.css" rel="stylesheet">
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
 
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
 
-      <title>Responsive portfolio website - Bedimcode</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-         
-      </header>
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
 
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <!--==================== HOME ====================-->
-         <section class="home section" id="home">
-            
-         </section>
+    .profile-img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--accent);
+      margin-bottom: 16px;
+    }
 
-         <!--==================== ABOUT ====================-->
-         <section class="about section" id="about">
-            
-         </section>
+    h1 { margin: 0 0 8px; font-size: 1.8rem; }
+    h2 { margin: 28px 0 12px; font-size: 1.25rem; color: #93c5fd; }
+    p { margin: 0 0 10px; color: var(--muted); }
 
-         <!--==================== SKILLS ====================-->
-         <section class="skills section">
-            
-         </section>
+    a { color: #60a5fa; text-decoration: none; }
+    a:hover { text-decoration: underline; }
 
-         <!--==================== SERVICES ====================-->
-         <section class="services section" id="services">
-            
-         </section>
+    details {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 12px;
+    }
 
-         <!--==================== PROJECTS ====================-->
-         <section class="projects section" id="projects">
-            
-         </section>
+    summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--text);
+    }
 
-         <!--==================== CONTACT ====================-->
-         <section class="contact section" id="contact">
-            
-         </section>
-      </main>
+    .details-body {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+    }
 
-      <!--==================== FOOTER ====================-->
-      <footer class="footer">
-         
-      </footer>
+    .project-preview {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 8px;
+      margin-top: 10px;
+      border: 1px solid var(--border);
+    }
 
-      <!--========== SCROLL UP ==========-->
-      
+    ul { margin: 8px 0 0; padding-right: 20px; }
+    li { margin-bottom: 6px; }
 
-      <!--=============== SCROLLREVEAL ===============-->
-      <script src=""></script>
+    .badge {
+      display: inline-block;
+      background: rgba(59, 130, 246, 0.18);
+      border: 1px solid rgba(96, 165, 250, 0.4);
+      color: #bfdbfe;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="profil.jpg" alt="Badr-Eddine Nouna" class="profile-img">
+      <h1>Badr-Eddine Nouna</h1>
+      <p>أخصائي تسويق رقمي — محفظتي الشخصية على GitHub Pages</p>
+      <p>البريد الإلكتروني: <a href="mailto:badr-eddine.nouna.27@ump.ac.ma">badr-eddine.nouna.27@ump.ac.ma</a></p>
+      <span class="badge">متاح للتعاون والمشاريع</span>
+    </header>
 
-      <!--=============== EMAIL JS ===============-->
-      
+    <section>
+      <h2>تفاصيل التفاصيل</h2>
 
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+      <details open>
+        <summary>نبذة وتخصص</summary>
+        <div class="details-body">
+          <p>إدارة الحملات، تحليل الأداء، وتحسين حضور العلامات التجارية رقمياً.</p>
+          <ul>
+            <li><strong>الهدف:</strong> تحويل الزيارات إلى عملاء فعليين.</li>
+            <li><strong>الأدوات:</strong> تحليلات الحملات، المحتوى، وتجربة المستخدم.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details open>
+        <summary>المشاريع (1 إلى 3)</summary>
+        <div class="details-body">
+          <details>
+            <summary>مشروع 1 — تحليل الحملات وتحسين الأداء</summary>
+            <div class="details-body">
+              <img src="project-1.jpg" alt="Campagne Digitale" class="project-preview">
+              <ul>
+                <li><strong>الدور:</strong> إدارة الحملات الإعلانية وتتبع العوائد.</li>
+                <li><strong>الأدوات:</strong> Google Analytics, Facebook Ads.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details>
+            <summary>مشروع 2 — صناعة المحتوى والهوية الرقمية</summary>
+            <div class="details-body">
+              <img src="project-2.jpg" alt="Content Strategy" class="project-preview">
+              <ul>
+                <li><strong>الدور:</strong> تخطيط وجدولة المحتوى وبناء هوية العلامة.</li>
+                <li><strong>الأدوات:</strong> Instagram, Content Calendar, Canva.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details>
+            <summary>مشروع 3 — مهارات المستقبل والذكاء الاصطناعي</summary>
+            <div class="details-body">
+              <img src="project-3.jpg" alt="IA Carrière 2027" class="project-preview">
+              <ul>
+                <li><strong>الدور:</strong> تسويق الابتكار وتطوير المهارات الرقمية.</li>
+                <li><strong>المفهوم:</strong> مهارات الذكاء الاصطناعي لعام 2027.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </details>
+
+      <details>
+        <summary>التواصل والملفات</summary>
+        <div class="details-body">
+          <ul>
+            <li><strong>المستودع:</strong> <code>badr-eddine.nouna.27-dot.github.io</code></li>
+          </ul>
+        </div>
+      </details>
+    </section>
+  </div>
+</body>
 </html>
